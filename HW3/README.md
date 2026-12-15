@@ -12,7 +12,7 @@ This project applies parametric Accelerated Failure Time (AFT) survival models t
 | `analysis.py` | Python implementation of the analysis pipeline |
 | `report.md` | Summary of findings, customer segments, retention budget, and recommendations |
 | `requirements.txt` | Required Python packages |
-| `data/telco.csv` | Input telecommunications dataset |
+| `telco.csv` | Input telecommunications dataset |
 
 ## Methodology
 
