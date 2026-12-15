@@ -47,5 +47,3 @@ python analysis.py
 ```
 
 Alternatively, open and run `analysis.ipynb` in Jupyter Notebook or Google Colab.
-
-**Note:** The dataset is located in the `data/` directory relative to the project folder.
